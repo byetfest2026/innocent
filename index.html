@@ -7,6 +7,12 @@
   <meta name="robots" content="noindex, nofollow" />
   <title>A Little Piece of My Heart ♡ — Mr. Waghmare</title>
 
+  <!-- Website Cameo Icon & Favicons (from Memory 04) -->
+  <link rel="icon" href="favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/icon-32.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/icons/icon-192.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/icons/apple-touch-icon.png" />
+
   <!-- Google Fonts: Playfair Display, Caveat, DM Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -31,10 +37,25 @@
   <canvas class="floating-hearts-canvas" id="floating-hearts-canvas" aria-hidden="true"></canvas>
   <div class="paper-grain-overlay" aria-hidden="true"></div>
 
-  <!-- Global Scroll Progress & Chapter Indicator -->
+  <!-- Global Scroll Progress, Cameo Logo & Chapter Indicator -->
   <div class="scroll-progress-wrap" id="scroll-progress-wrap" aria-hidden="true">
     <div class="scroll-progress-bar" id="scroll-progress-bar"></div>
   </div>
+  <header class="site-brand-bar">
+    <a href="#invitation" class="site-logo" aria-label="A Little Piece of My Heart — Back to top">
+      <picture class="site-logo__icon-wrap">
+        <source srcset="assets/icons/logo-icon.webp" type="image/webp" />
+        <img
+          src="assets/icons/logo-icon.png"
+          alt="Cameo portrait logo"
+          class="site-logo__img"
+          width="40"
+          height="40"
+        />
+      </picture>
+      <span class="site-logo__text">Innocent ♡</span>
+    </a>
+  </header>
   <div class="chapter-pill" id="chapter-pill" aria-hidden="true">01 · The Invitation</div>
 
   <main>

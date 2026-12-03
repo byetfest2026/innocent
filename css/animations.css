@@ -1,0 +1,63 @@
+/* ==========================================================================
+   SCRAPBOOK MOTION & ANIMATION HELPERS
+   ========================================================================== */
+
+@keyframes spoolSpin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes gentleFloat {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-7px) rotate(1.5deg);
+  }
+}
+
+@keyframes sealPulse {
+  0%, 100% {
+    transform: translate(-50%, -50%) scale(1);
+  }
+  50% {
+    transform: translate(-50%, -50%) scale(1.045);
+  }
+}
+
+.invitation-botanical--tl {
+  animation: gentleFloat 7.5s ease-in-out infinite;
+}
+
+.invitation-botanical--br {
+  animation: gentleFloat 8.8s ease-in-out infinite reverse;
+}
+
+.wax-seal-btn {
+  animation: sealPulse 3.6s ease-in-out infinite;
+}
+
+.wax-seal-btn.is-opened {
+  animation: none;
+}
+
+/* Word-by-word reveal styling for Section 02 & Section 08 */
+.word-token {
+  display: inline-block;
+  will-change: transform, opacity;
+}
+
+/* Portrait SVG stroke animation support */
+.portrait-lines-overlay .sketch-stroke {
+  transition: stroke-dashoffset 0.1s linear;
+}
+
+/* Smooth reveal safety: if JS fails to init, never hide content permanently */
+.no-js [data-reveal] {
+  opacity: 1 !important;
+  transform: none !important;
+}

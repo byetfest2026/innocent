@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 1440" fill="none">
+  <g stroke="#55413F" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.72">
+    <!-- Hair crown & natural parting -->
+    <path class="sketch-stroke" d="M 32 455 C 58 275, 195 162, 395 158 C 430 158, 452 178, 462 204 C 482 162, 540 152, 625 166 C 745 190, 818 295, 832 460" />
+    <path class="sketch-stroke" d="M 55 445 C 145 340, 295 280, 445 276 C 595 276, 725 345, 792 455" />
+    <!-- Eyebrows & bindi -->
+    <path class="sketch-stroke" d="M 88 648 C 165 604, 292 608, 378 638" />
+    <path class="sketch-stroke" d="M 518 656 C 592 632, 685 636, 762 666" />
+    <circle class="sketch-stroke" cx="453" cy="650" r="4" />
+    <!-- Glasses frame -->
+    <path class="sketch-stroke" d="M 42 668 C 145 645, 315 654, 412 712 C 415 805, 355 896, 228 902 C 110 906, 46 825, 42 668 Z" />
+    <path class="sketch-stroke" d="M 484 714 C 578 660, 738 658, 822 688 C 824 815, 755 902, 636 904 C 524 904, 480 818, 484 714 Z" />
+    <path class="sketch-stroke" d="M 410 718 C 435 698, 462 700, 486 720" />
+    <!-- Eyes -->
+    <path class="sketch-stroke" d="M 142 742 C 188 714, 268 714, 322 744 C 268 768, 188 768, 142 742 Z" />
+    <path class="sketch-stroke" d="M 548 756 C 594 728, 668 728, 718 756 C 668 780, 594 780, 548 756 Z" />
+    <!-- Nose & gentle smile -->
+    <path class="sketch-stroke" d="M 455 724 C 446 818, 392 895, 355 942 C 392 982, 485 984, 548 948" />
+    <path class="sketch-stroke" d="M 225 1072 C 325 1138, 472 1140, 592 1068" />
+    <path class="sketch-stroke" d="M 255 1064 C 350 1038, 470 1036, 568 1066" />
+    <!-- Cheek, chin & resting hand -->
+    <path class="sketch-stroke" d="M 42 930 C 75 1110, 175 1235, 295 1282" />
+    <path class="sketch-stroke" d="M 806 865 C 835 902, 825 965, 765 1030 C 695 1105, 595 1190, 495 1300 L 420 1405" />
+    <path class="sketch-stroke" d="M 796 876 C 755 945, 685 1020, 605 1085 C 510 1165, 345 1245, 275 1345 C 258 1372, 252 1400, 255 1425" />
+    <!-- Flowing hair & cross-hatch accents -->
+    <path class="sketch-stroke" stroke-width="1.4" stroke-opacity="0.45" d="M 835 720 C 905 860, 935 1080, 895 1360 M 765 1150 L 845 1065 M 115 1195 L 195 1135" />
+  </g>
+</svg>

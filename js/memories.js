@@ -113,33 +113,33 @@ window.SCRAPBOOK_DATA = {
    * before gifting, or customize the titles and notes as you wish.
    */
   littleNotes: [
-    {
-      id: "note-1",
-      theme: "blush",
-      title: "A tiny habit I always notice",
-      placeholderHint: "[Editable Note 01 — Add a small habit of Innocent's you quietly adore in js/memories.js]",
-      body: "Write a real, small detail here — something only you notice when Innocent smiles, speaks, or gets shy."
-    },
-    {
-      id: "note-2",
-      theme: "lavender",
-      title: "Words of yours I kept",
-      placeholderHint: "[Editable Note 02 — Add a real phrase she uses in js/memories.js]",
-      body: "Write a real sentence, playful phrase, or sweet moment from your conversations that stayed with you."
-    },
-    {
-      id: "note-3",
-      theme: "cream",
-      title: "A quiet memory of ours",
-      placeholderHint: "[Editable Note 03 — Add a real personal memory in js/memories.js]",
-      body: "Share a brief, genuine moment between the two of you that still makes you smile whenever you think of it."
-    },
-    {
-      id: "note-4",
-      theme: "blush",
-      title: "Something I'm grateful for",
-      placeholderHint: "[Editable Note 04 — Add one honest thought of gratitude in js/memories.js]",
-      body: "Write one honest, heartfelt thought about what knowing Innocent has meant to you — from Mr. Waghmare."
-    }
-  ]
+  {
+    id: "note-1",
+    theme: "blush",
+    title: "The way your eyes find me",
+    placeholderHint: "A little something about the way she looks at you.",
+    body: "Sometimes, you look at me as if I'm someone worth admiring. I hope you know, those eyes are my favourite place to be."
+  },
+  {
+    id: "note-2",
+    theme: "lavender",
+    title: "The words I never want to forget",
+    placeholderHint: "Three little words I'll always remember.",
+    body: "\"Don't leave me\" — three little words, yet somehow they make me want to stay, choose you, and keep choosing you, every single day."
+  },
+  {
+    id: "note-3",
+    theme: "cream",
+    title: "A hug that felt like home",
+    placeholderHint: "Our first hug, a moment I wish could last forever.",
+    body: "Our first hug. Neither of us wanted to let go. Maybe our hearts had already found a place where they belonged."
+  },
+  {
+    id: "note-4",
+    theme: "blush",
+    title: "What loving you changed",
+    placeholderHint: "A little gratitude for the person who changed me.",
+    body: "You turned a selfish man into someone who finds his happiness in yours. And I'd make that change a thousand times over."
+  }
+]
 };

@@ -5,13 +5,52 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="author" content="Mr. Waghmare" />
   <meta name="robots" content="noindex, nofollow" />
-  <title>A Little Piece of My Heart ♡ — Mr. Waghmare</title>
+  <title></title>
 
-  <!-- Website Cameo Icon & Favicons (from Memory 04) -->
-  <link rel="icon" href="favicon.ico" sizes="any" />
-  <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/icon-32.png" />
-  <link rel="icon" type="image/png" sizes="192x192" href="assets/icons/icon-192.png" />
-  <link rel="apple-touch-icon" sizes="180x180" href="assets/icons/apple-touch-icon.png" />
+  <!-- IST Launch Gate (14 Dec 2026, 5:00 PM IST): blank page, no title/icon until launch -->
+  <script>
+    (function () {
+      var launchAt = Date.parse("2026-12-14T17:00:00+05:30");
+      if (Date.now() < launchAt) {
+        document.documentElement.classList.add("pre-launch");
+        var blankIcon = document.createElement("link");
+        blankIcon.id = "blank-favicon";
+        blankIcon.rel = "icon";
+        blankIcon.href = "data:,";
+        document.head.appendChild(blankIcon);
+      } else {
+        document.title = "A Little Piece of My Heart ♡ — Mr. Waghmare";
+      }
+    })();
+  </script>
+  <style>
+    .stay-tuned-gate {
+      display: none;
+    }
+    html.pre-launch,
+    html.pre-launch body {
+      background: #ffffff !important;
+      color: #111111 !important;
+      margin: 0 !important;
+      padding: 0 !important;
+      height: 100% !important;
+      overflow: auto !important;
+    }
+    html.pre-launch body > *:not(#stay-tuned-gate) {
+      display: none !important;
+    }
+    html.pre-launch #stay-tuned-gate {
+      display: block !important;
+      padding: 1.5rem;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    html.pre-launch #stay-tuned-gate h2 {
+      margin: 0;
+      font-size: 1.5rem;
+      font-weight: 600;
+      color: #111111;
+    }
+  </style>
 
   <!-- Google Fonts: Playfair Display, Caveat, DM Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -28,8 +67,11 @@
   <link rel="stylesheet" href="css/responsive.css" />
 </head>
 <body class="story-locked">
+  <div id="stay-tuned-gate" class="stay-tuned-gate">
+    <h2>Stay tuned</h2>
+  </div>
   <script>
-    if (window.location.hash && window.location.hash !== "#invitation") {
+    if (!document.documentElement.classList.contains("pre-launch") && window.location.hash && window.location.hash !== "#invitation") {
       document.body.classList.remove("story-locked");
     }
   </script>
@@ -501,6 +543,7 @@
   </div>
 
   <!-- Application Modules (Zero blocking on external CDNs) -->
+  <script src="js/launch-gate.js" defer></script>
   <script src="js/memories.js" defer></script>
   <script src="js/hearts.js" defer></script>
   <script src="js/music.js" defer></script>

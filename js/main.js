@@ -301,8 +301,9 @@
     }
   }
 
-  document.addEventListener("DOMContentLoaded", () => {
-    document.documentElement.classList.remove("no-js");
+  function bootScrapbook() {
+    if (document.documentElement.dataset.scrapbookBooted === "true") return;
+    document.documentElement.dataset.scrapbookBooted = "true";
 
     renderOurMemories();
     renderSareeMemories();
@@ -316,5 +317,15 @@
     window.ScrapbookMusic?.init();
     window.PortraitSketch?.init();
     window.ScrapbookAnimations?.init();
+  }
+
+  document.addEventListener("DOMContentLoaded", () => {
+    document.documentElement.classList.remove("no-js");
+
+    if (window.ScrapbookGate) {
+      window.ScrapbookGate.onUnlock(bootScrapbook);
+    } else {
+      bootScrapbook();
+    }
   });
 })();

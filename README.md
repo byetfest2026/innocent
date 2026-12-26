@@ -15,18 +15,20 @@ little-love-story/
 ├── README.md
 ├── assets/
 │   ├── photos/
-│   │   ├── memory-01.jpg ... memory-09.jpg
+│   │   ├── memory-01.jpg ... memory-08.jpg
+│   │   ├── memory10.jpeg
 │   │   └── webp/
-│   │       └── memory-01.webp ... memory-09.webp
+│   │       └── memory-01.webp ... memory-08.webp
 │   ├── portraits/
 │   │   ├── original-portrait.jpg
 │   │   ├── pencil-sketch.png
 │   │   ├── pencil-sketch.webp
 │   │   └── sketch-lines.svg
 │   ├── music/
-│   │   └── background.mp3        (optional — place your MP3 here)
-│   ├── textures/
-│   └── illustrations/
+│   │   ├── background.mp3        (background cassette music)
+│   │   └── Khat.mp3              (flower garden transition music)
+│   ├── icons/
+│   └── ...
 ├── css/
 │   ├── main.css
 │   ├── scrapbook.css
@@ -34,6 +36,8 @@ little-love-story/
 │   └── responsive.css
 └── js/
     ├── memories.js               (editable captions & Section 07 notes)
+    ├── hearts.js
+    ├── flower-garden.js
     ├── music.js
     ├── portrait.js
     ├── animations.js
@@ -46,15 +50,15 @@ little-love-story/
 
 | File | Section | Description |
 | :--- | :--- | :--- |
+| `memory10.jpeg` | Blooms That Gather Into You | Yellow outfit portrait revealed by the golden flower meadow (`Khat.mp3`) |
 | `memory-01.jpg` | Section 03 — Our Memories | Both of us together (landscape) |
 | `memory-02.jpg` | Section 03 — Our Memories | Both of us together (vertical close-up) |
 | `memory-03.jpg` | Section 04 — Poetry in Six Yards | Pink & gold saree by the window |
-| `memory-04.jpg` | Section 04 — Poetry in Six Yards | Teal & pink traditional saree |
+| `memory-04.jpg` | Section 04 — Poetry in Six Yards | Teal & pink traditional saree (also cameo icon) |
 | `memory-05.jpg` | Section 05 — Video Call Memories | Video call (green sweater, bright smile) |
 | `memory-06.jpg` | Section 05 — Video Call Memories | Video call (warm morning smile) |
 | `memory-07.jpg` | Section 05 — Video Call Memories | Close-up resting cheek on hand |
 | `memory-08.jpg` | Section 05 — Video Call Memories | Night video call (gentle shy smile) |
-| `memory-09.jpg` | Section 05 — Special Emotional Memory | Crying video call photograph (apology caption) |
 
 ---
 
@@ -62,8 +66,8 @@ little-love-story/
 
 ### 1. Editing Captions & Section 07 Personal Notes
 Open [`js/memories.js`](js/memories.js) and edit:
-- `ourMemories`, `sareeMemories`, `videoCallMemories`, and `emotionalMemory` captions/titles
-- `littleNotes` — replace the four placeholder bodies with genuine personal memories before publishing.
+- `ourMemories`, `sareeMemories`, and `videoCallMemories` captions/titles
+- `littleNotes` — personalize titles, hints, or messages as desired.
 
 ### 2. Replacing Photographs
 Replace any `assets/photos/memory-0X.jpg` file (and delete or regenerate the matching `assets/photos/webp/memory-0X.webp` file so the `<picture>` tag serves the updated image).

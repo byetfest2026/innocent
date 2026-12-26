@@ -47,13 +47,22 @@ window.ScrapbookMusic = (() => {
     }
   }
 
+  function pauseAudio() {
+    if (!audio || !isPlaying) return;
+    audio.pause();
+    isPlaying = false;
+    updateUI();
+  }
+
   function togglePlay() {
     if (!audio || !isAvailable) return;
     if (isPlaying) {
-      audio.pause();
-      isPlaying = false;
-      updateUI();
+      pauseAudio();
     } else {
+      // Ensure the other song (Khat.mp3) pauses before starting background music
+      if (window.FlowerGardenBox && typeof window.FlowerGardenBox.pauseAudio === "function") {
+        window.FlowerGardenBox.pauseAudio();
+      }
       const playPromise = audio.play();
       if (playPromise && typeof playPromise.then === "function") {
         playPromise
@@ -106,6 +115,7 @@ window.ScrapbookMusic = (() => {
 
   return {
     init,
+    pause: pauseAudio,
     onStoryOpened: revealPlayerIfReady
   };
 })();

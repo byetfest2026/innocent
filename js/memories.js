@@ -97,16 +97,6 @@ window.SCRAPBOOK_DATA = {
     }
   ],
 
-  emotionalMemory: {
-    id: "memory-09",
-    label: "A moment I still carry gently",
-    caption:
-      "I wish I could have held your worries gently instead of adding to them; I'm sorry for the tears my words caused.",
-    webp: "assets/photos/webp/memory-09.webp",
-    jpg: "assets/photos/memory-09.jpg",
-    alt: "Emotional video call photograph where you were wiping away tears"
-  },
-
   /**
    * SECTION 07 — EDITABLE LITTLE NOTES
    * Replace the placeholder text inside each `body` with your own personal details
@@ -117,28 +107,28 @@ window.SCRAPBOOK_DATA = {
     id: "note-1",
     theme: "blush",
     title: "The way your eyes find me",
-    placeholderHint: "A little something about the way she looks at you.",
+    placeholderHint: "— my favourite place to be",
     body: "Sometimes, you look at me as if I'm someone worth admiring. I hope you know, those eyes are my favourite place to be."
   },
   {
     id: "note-2",
     theme: "lavender",
     title: "The words I never want to forget",
-    placeholderHint: "Three little words I'll always remember.",
+    placeholderHint: "— three little words I'll always hold close",
     body: "\"Don't leave me\" — three little words, yet somehow they make me want to stay, choose you, and keep choosing you, every single day."
   },
   {
     id: "note-3",
     theme: "cream",
     title: "A hug that felt like home",
-    placeholderHint: "Our first hug, a moment I wish could last forever.",
+    placeholderHint: "— a moment I wish could last forever",
     body: "Our first hug. Neither of us wanted to let go. Maybe our hearts had already found a place where they belonged."
   },
   {
     id: "note-4",
     theme: "blush",
     title: "What loving you changed",
-    placeholderHint: "A little gratitude for the person who changed me.",
+    placeholderHint: "— thank you for changing my heart, Innocent",
     body: "You turned a selfish man into someone who finds his happiness in yours. And I'd make that change a thousand times over."
   }
 ]

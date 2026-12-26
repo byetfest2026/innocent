@@ -118,9 +118,7 @@
 
   function renderVideoCallMemories() {
     const collage = document.getElementById("videocall-collage");
-    const emotionalWrap = document.getElementById("emotional-memory-wrap");
     const calls = window.SCRAPBOOK_DATA?.videoCallMemories;
-    const emotional = window.SCRAPBOOK_DATA?.emotionalMemory;
 
     if (collage && calls) {
       const sprockets = `
@@ -156,30 +154,6 @@
         `
         )
         .join("");
-    }
-
-    if (emotionalWrap && emotional) {
-      emotionalWrap.innerHTML = `
-        <article class="emotional-memory-card">
-          <div class="emotional-photo-frame">
-            <button
-              type="button"
-              class="film-photo-btn"
-              data-lightbox-src="${emotional.jpg}"
-              data-lightbox-caption="${emotional.caption}"
-              aria-label="Open emotional memory photograph"
-            >
-              ${renderPictureMarkup(emotional)}
-            </button>
-          </div>
-          <div class="emotional-text-box">
-            <p class="emotional-note-label">${emotional.label}</p>
-            <blockquote class="emotional-caption">
-              “${emotional.caption}”
-            </blockquote>
-          </div>
-        </article>
-      `;
     }
   }
 
@@ -314,6 +288,7 @@
     initInteractions();
 
     window.FloatingHearts?.init();
+    window.FlowerGardenBox?.init();
     window.ScrapbookMusic?.init();
     window.PortraitSketch?.init();
     window.ScrapbookAnimations?.init();
@@ -321,11 +296,6 @@
 
   document.addEventListener("DOMContentLoaded", () => {
     document.documentElement.classList.remove("no-js");
-
-    if (window.ScrapbookGate) {
-      window.ScrapbookGate.onUnlock(bootScrapbook);
-    } else {
-      bootScrapbook();
-    }
+    bootScrapbook();
   });
 })();

@@ -17,6 +17,7 @@ window.ScrapbookAnimations = (() => {
   const CHAPTER_LABELS = {
     "invitation": "01 · The Invitation",
     "before-memories": "02 · Before the Memories",
+    "flower-garden": "Blooms · Khat",
     "our-memories": "03 · Our Memories",
     "six-yards": "04 · Poetry in Six Yards",
     "video-calls": "05 · Video Call Memories",
@@ -321,6 +322,22 @@ window.ScrapbookAnimations = (() => {
       scrollTrigger: { trigger: "#before-memories", start: "top 74%", once: true }
     });
 
+    // 2b. Golden Flower Meadow Box rising smoothly from bottom
+    const flowerBox = document.querySelector(".flower-box");
+    if (flowerBox) {
+      gsap.from(flowerBox, {
+        y: 68,
+        opacity: 0,
+        duration: 0.95,
+        ease: "power3.out",
+        scrollTrigger: {
+          trigger: "#flower-garden",
+          start: "top 82%",
+          once: true
+        }
+      });
+    }
+
     // 3. Section 03 — Polaroids & story cards rising smoothly from bottom
     gsap.utils.toArray(".memory-spread").forEach((spread, idx) => {
       const frame = spread.querySelector(".polaroid-frame");
@@ -512,15 +529,6 @@ window.ScrapbookAnimations = (() => {
         });
       });
     }
-
-    // Quiet, reverent bottom-up reveal for Memory 09 (crying photo)
-    gsap.from(".emotional-memory-card", {
-      opacity: 0,
-      y: 58,
-      duration: 1.0,
-      ease: "power3.out",
-      scrollTrigger: { trigger: ".emotional-memory-wrap", start: "top 84%", once: true }
-    });
 
     // 6. Section 06 — Portrait sketches automatically on its own when scrolled into view
     const sketchbookPage = document.getElementById("sketchbook-page");

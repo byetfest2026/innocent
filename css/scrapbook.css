@@ -310,6 +310,103 @@
 }
 
 /* --------------------------------------------------------------------------
+   GOLDEN FLOWER MEADOW -> PORTRAIT BOX (BELOW BEFORE MEMORIES)
+   -------------------------------------------------------------------------- */
+.flower-garden-section {
+  background:
+    radial-gradient(circle at 50% 35%, rgba(255, 224, 140, 0.24), transparent 55%),
+    rgba(255, 248, 242, 0.68);
+}
+
+.flower-box {
+  position: relative;
+  max-width: 880px;
+  margin-inline: auto;
+  background: var(--bg-paper);
+  border: 1px solid rgba(199, 107, 131, 0.24);
+  border-radius: 10px;
+  padding: clamp(0.85rem, 2.5vw, 1.35rem);
+  box-shadow: var(--shadow-paper-lg);
+  transition: box-shadow 0.55s ease, border-color 0.55s ease;
+}
+
+.flower-box.is-playing {
+  border-color: rgba(217, 154, 43, 0.65);
+  box-shadow:
+    0 24px 56px rgba(85, 65, 63, 0.16),
+    0 0 36px rgba(255, 208, 86, 0.28);
+}
+
+.flower-box__tape-tl {
+  top: -12px;
+  left: 24px;
+  transform: rotate(-8deg);
+}
+
+.flower-box__tape-br {
+  bottom: -12px;
+  right: 24px;
+  transform: rotate(-6deg);
+}
+
+.flower-canvas-wrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  border-radius: 6px;
+  overflow: hidden;
+  border: 1px solid rgba(85, 65, 63, 0.14);
+  background: #17111A;
+}
+
+@media (min-width: 680px) {
+  .flower-canvas-wrap {
+    aspect-ratio: 16 / 10;
+    max-height: 560px;
+  }
+}
+
+.flower-garden-canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.flower-box__controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem 1rem;
+  margin-top: 1.15rem;
+}
+
+.flower-box__play-btn {
+  background: linear-gradient(180deg, #FFFCF8 0%, #FFF2D8 100%);
+  border-color: rgba(217, 154, 43, 0.55);
+}
+
+.flower-box__play-btn:hover {
+  border-color: #D99A2B;
+}
+
+.flower-box__status {
+  font-family: var(--font-hand);
+  font-size: 1.15rem;
+  color: var(--ink-soft);
+  width: 100%;
+  text-align: center;
+}
+
+@media (min-width: 680px) {
+  .flower-box__status {
+    width: auto;
+    margin-left: 0.35rem;
+    text-align: left;
+  }
+}
+
+/* --------------------------------------------------------------------------
    SECTION 03 — OUR MEMORIES (POLAROIDS)
    -------------------------------------------------------------------------- */
 .memories-section {
